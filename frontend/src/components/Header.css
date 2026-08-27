@@ -1,0 +1,47 @@
+.header{
+
+    height:70px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-around;
+
+    background:#0b1220;
+
+    border-bottom:1px solid #1d2635;
+
+}
+
+.status-card{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    color:white;
+
+}
+
+.status-card small{
+
+    color:#7d8ca5;
+
+    display:block;
+
+    font-size:11px;
+
+}
+
+.status-card h4{
+
+    margin:2px 0;
+
+    color:#ffffff;
+
+    font-size:15px;
+
+}
